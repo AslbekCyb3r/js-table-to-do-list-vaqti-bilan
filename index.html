@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .edit-btn {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .dalete-btn {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .edit-btn:hover {
+            background-color: darkgreen;
+        }
+
+        .dalete-btn:hover {
+            background-color: darkred;
+        }
+    </style>
+
+    <h1>table</h1>
+
+    <input type="text" id="name" placeholder="ish turi">
+    <input type="datetime-local" id="time">
+    <button onclick="save()">saqlash</button>
+
+    <table id="soz" border="1" style="border-collapse: collapse; margin-top: 10px;">
+
+    </table>
+
+
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
